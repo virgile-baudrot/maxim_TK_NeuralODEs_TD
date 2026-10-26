@@ -13,7 +13,9 @@ authors:
   - family-names: "Charles"
     given-names: "Sandrine"
 version: 1.0.0
-url: "https://github.com/virgile-baudrot/maxim_tk_neuralodes_td"
+url: "https://github.com/Qonfluens/maxim_TK_NeuralODEs_TD"
+repository-code: "https://github.com/Qonfluens/maxim_TK_NeuralODEs_TD"
+doi: "10.5281/zenodo.22705948"
 preferred-citation:
   type: article
   authors:
